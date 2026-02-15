@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "835075410901",
+    "project_id": "chatapp-caca2",
+    "storage_bucket": "chatapp-caca2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835075410901:android:1f6eec7c9adddcd47b0b5c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSSbMcytx-OGoQSa2DwzPmdKckovVrTVk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
